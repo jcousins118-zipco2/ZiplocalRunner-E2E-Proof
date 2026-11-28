@@ -1,3 +1,14 @@
+<!-- repo-header:start (added 28 Nov 2026 tidy-up; safe to remove) -->
+> [!WARNING]
+> **ARCHIVED, kept for record.** Nobody is working on this repo any more. Nothing has been deleted.
+>
+> **Family:** ZipForge and ZipOS (coding agent) · **Status:** Archived, kept for record
+>
+> One-off public test run for ZiplocalRunner.
+>
+> All repos are listed in one place: [START HERE](https://github.com/jcousins118-zipco2/Engineering-Estate/blob/main/START-HERE.md)
+<!-- repo-header:end -->
+
 # ZiplocalRunner-E2E-Proof
 
 A throwaway repo used once to prove the Zip Local Runner end to end (ChatGPT to laptop and back). Not a product.
